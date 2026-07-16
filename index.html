@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exclusive Guest Registry</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Guest Registry</h1>
+      <p id="counter-text">Seats remaining: 10 / 10</p>
+    </header>
+
+    <div id="alert-box" class="alert hidden"></div>
+
+    <form id="guest-form">
+      <div class="input-group">
+        <label for="guest-name">Full Name</label>
+        <input type="text" id="guest-name" placeholder="e.g., Jane Doe" required>
+      </div>
+
+      <div class="input-group">
+        <label for="guest-email">Email Address</label>
+        <input type="email" id="guest-email" placeholder="e.g., jane@example.com" required>
+      </div>
+
+      <button type="submit" id="submit-btn">Register Guest</button>
+    </form>
+
+    <div class="table-container">
+      <h3>Registered Guests</h3>
+      <table id="guest-table">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="guest-list-body">
+          </tbody>
+      </table>
+    </div>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
